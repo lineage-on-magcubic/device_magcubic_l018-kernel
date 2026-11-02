@@ -47,8 +47,16 @@ snd_soc_sunxi_pcm.ko
 stmmac-platform.ko
 stmmac.ko
 stmvl53l1.ko
+sunrpc.ko
+sunxi-direct-gpio.ko
 sunxi-hci.ko
 sunxi-ir-rx.ko
+sunxi_ac_virtual_power.ko
+sunxi_rfkill.ko
 sunxi_usb_udc.ko
 sunxi_usbc.ko
+thermal-generic-adc.ko
+vs-display.ko
 vs-osd.ko
+xradio_btlpm.ko
+xvatouch.ko
